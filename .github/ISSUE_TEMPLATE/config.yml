@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Security Vulnerability (Private Report)
+    url: https://github.com/Frank94Chan/AndroidHIDEmulator/security/advisories/new
+    about: Please report security or privacy vulnerabilities privately via GitHub Security Advisories instead of public issues.

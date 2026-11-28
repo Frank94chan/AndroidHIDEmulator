@@ -1,0 +1,28 @@
+name: Feature Request
+description: Suggest an enhancement, layout, or HID profile improvement for AndroidHIDEmulator
+title: "[Feat]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or Use Case
+      description: 描述你希望解决的远程控制场景或痛点
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Solution
+      description: 期望的按键布局、手势逻辑、描述符策略或系统快捷键支持
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives Considered
+      description: 是否考虑过其他替代方案或现有限制
+    validations:
+      required: false

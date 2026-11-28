@@ -1,0 +1,58 @@
+name: Bug Report
+description: Report a crash, Bluetooth HID compatibility issue, or input/UI bug in AndroidHIDEmulator
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈 AndroidHIDEmulator 问题！请在提交前先脱敏蓝牙 MAC 地址或私人设备名称。
+
+  - type: dropdown
+    id: component
+    attributes:
+      label: Affected Module / Mode
+      options:
+        - Bluetooth HID Pairing / Connection
+        - HID Descriptor Profile (COMBO_ALL / IOS_COMPAT / MOUSE_MEDIA_ONLY / GAMEPAD_ONLY)
+        - Mouse / Touchpad / Gyro Air Mouse
+        - Portrait Keyboard / Text Injection
+        - Gamepad / Virtual Stick / Turbo
+        - Media & Presenter / OS Shortcut Routing
+        - Foreground Service / Haptics / Settings
+    validations:
+      required: true
+
+  - type: input
+    id: environment
+    attributes:
+      label: Device & Host Environment
+      description: 模拟端手机型号/Android 版本，以及受控端主机系统（Windows / Linux / macOS / Android / iOS）
+      placeholder: "e.g. Pixel 9 (Android 16) -> iPadOS 18 / Windows 11"
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Describe the bug
+      description: 清晰描述遇到的异常现象（如连接失败、光标卡顿、按键无响应、按键粘滞等）
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: 最小可复现步骤
+    validations:
+      required: true
+
+  - type: textarea
+    id: diagnostic
+    attributes:
+      label: App Version & Diagnostic Info
+      description: 请填写「设置 -> 版本信息与恢复默认」中的版本号，以及「自检诊断」页中的延迟/错误提示（请脱敏 MAC 地址）
+      placeholder: "V0.1.0 (Build 100/102)"
+    validations:
+      required: false
